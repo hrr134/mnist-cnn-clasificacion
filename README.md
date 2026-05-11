@@ -28,6 +28,7 @@ MNIST — 60,000 imágenes de entrenamiento, 10,000 de prueba
 
 
 <img width="1381" height="691" alt="image" src="https://github.com/user-attachments/assets/005c4a1d-82bd-4983-807e-ee442f49dfb3" />
+<img width="317" height="178" alt="image" src="https://github.com/user-attachments/assets/3f6f8ddb-d015-4530-819f-77f1ac95a028" />
 
 
 
